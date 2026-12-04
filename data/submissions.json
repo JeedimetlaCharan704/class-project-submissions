@@ -11,7 +11,7 @@
     "projectTitle": "AegisTruth: Autonomous Multi-Modal Misinformation Forensics & On-Chain Media Provenance Protocol",
     "domain": "Data Science & Big Data",
     "abstractText": "An end-to-end Data Warehousing & Data Mining (DWDM) misinformation forensics engine uniting a Red-Team Generative AI Lab, Multi-Modal Forensics Swarm (Shannon Entropy, Type-Token Ratio, Burstiness & 15x Canvas ELA), Kimball Star Schema + SCD Type 2 in DuckDB (OLAP Roll-up/Drill-down/Slice/Dice/Pivot), Isolation Forest anomaly detection, K-Means clustering (s=0.6898), FP-Growth rules (Lift 4.15x), and EIP-712 cryptographic provenance on Base Sepolia (AegisTruthRegistry.sol).",
-    "literatureSurveyText": "2025-2026 Verified DOI Survey: Hu et al. (2025) Fake News Detection via LLMs (10.1145/3701551.3703519), Chen & Shu (2025) Combating Misinformation in Age of LLMs (10.1145/3664647.3680614), Sun et al. (2025) Multimodal Deepfake & ELA Forensics, and DuckDB Vectorized OLAP Star Schema.",
+    "literatureSurveyText": "Surveyed 6 peer-reviewed studies with verified DOI links: Vosoughi et al. (Science, 10.1126/science.aap9559), Shu et al. (ACM KDD Explorations, 10.1145/3137597.3137600), Goodfellow et al. (arXiv:1406.2661), Mitchell et al. DetectGPT (arXiv:2301.11305), Liu et al. Isolation Forest (10.1109/ICDM.2008.17), and Han et al. FP-Growth (10.1145/342009.335372).",
     "projectLink": "https://aegis-truth.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/aegis-truth",
     "fileUrl": "https://github.com/JeedimetlaCharan704/class-project-submissions/raw/main/uploads/AEGISTRUTH_DWDM_PROJECT_REPORT.pdf",
